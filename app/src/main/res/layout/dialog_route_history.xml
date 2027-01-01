@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/brand_medium"
+        android:gravity="center_vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/btn_close_history"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:text="✕"
+            android:textSize="18sp"
+            android:textColor="@color/brand_text"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="مسیرهای من"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/brand_text"
+            android:gravity="right"
+            android:paddingRight="6dp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⭐ ایستگاه‌های ستاره‌دار"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="#1D2D1F"
+        android:padding="10dp"
+        android:background="#F5F5F5"
+        android:gravity="right" />
+
+    <LinearLayout
+        android:id="@+id/stations_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/tv_history_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="★ مسیرهای ذخیره‌شده"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="#1D2D1F"
+        android:padding="10dp"
+        android:background="#F5F5F5"
+        android:gravity="right" />
+
+    <LinearLayout
+        android:id="@+id/favorites_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🕒 تاریخچهٔ اخیر"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:textColor="#1D2D1F"
+        android:padding="10dp"
+        android:background="#F5F5F5"
+        android:gravity="right" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/history_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp" />
+    </ScrollView>
+</LinearLayout>

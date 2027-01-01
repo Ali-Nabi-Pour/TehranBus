@@ -1,0 +1,25 @@
+buildscript {
+    repositories {
+        maven {
+            url 'https://maven.myket.ir'
+        }
+        mavenCentral()
+    }
+
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.2.2'
+    }
+}
+
+allprojects {
+    repositories {
+        maven {
+            url 'https://maven.myket.ir'
+        }
+        mavenCentral()
+    }
+}
+
+tasks.register('clean', Delete) {
+    delete rootProject.layout.buildDirectory
+}

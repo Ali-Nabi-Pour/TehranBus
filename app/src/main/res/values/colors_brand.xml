@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_dark">#1D2D1F</color>
+    <color name="brand_medium">#364A31</color>
+    <color name="brand_light">#4A6046</color>
+    <color name="brand_text">#FFFFFF</color>
+    <color name="brand_text_muted">#A8B8A4</color>
+
+    <color name="brand_accent">#6ECF6E</color>
+    <color name="brand_accent_light">#A8E6A8</color>
+    <color name="brand_warning">#FFB74D</color>
+    <color name="brand_error">#EF5350</color>
+    <color name="brand_bg_light">#F5F7F5</color>
+    <color name="brand_card_bg">#FFFFFF</color>
+    <color name="brand_divider">#E0E4E0</color>
+</resources>

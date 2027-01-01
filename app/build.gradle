@@ -1,0 +1,87 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.bithextransit'
+    compileSdkVersion 34
+    buildToolsVersion '34.0.0'
+
+    defaultConfig {
+        applicationId 'com.bithextransit'
+        minSdkVersion 10
+        targetSdkVersion 10
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    flavorDimensions "tiles"
+    productFlavors {
+        light {
+            dimension "tiles"
+            applicationIdSuffix ".light"
+            versionCode 1
+            versionNameSuffix "-light (z10-12)"
+            resValue "string", "app_name", "رهرو"
+            resValue "bool", "is_nomap_version", "false"
+        }
+        medium {
+            dimension "tiles"
+            applicationIdSuffix ".medium"
+            versionCode 2
+            versionNameSuffix "-medium (z10-13)"
+            resValue "string", "app_name", "رهرو"
+            resValue "bool", "is_nomap_version", "false"
+        }
+        full {
+            dimension "tiles"
+            applicationIdSuffix ".full"
+            versionCode 3
+            versionNameSuffix "-full (z10-14)"
+            resValue "string", "app_name", "رهرو"
+            resValue "bool", "is_nomap_version", "false"
+        }
+        nomap {
+            dimension "tiles"
+            applicationIdSuffix ".nomap"
+            versionCode 4
+            versionNameSuffix "-nomap (بدون نقشه)"
+            resValue "string", "app_name", "رهرو"
+            resValue "bool", "is_nomap_version", "true"
+        }
+    }
+
+    signingConfigs {
+        release {
+            storeFile file("../release.keystore")
+            storePassword System.getenv("KEYSTORE_PASSWORD") ?: "bithex2024"
+            keyAlias System.getenv("KEY_ALIAS") ?: "bithextransit"
+            keyPassword System.getenv("KEY_PASSWORD") ?: "bithex2024"
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false
+        abortOnError false
+        disable 'ExpiredTargetSdkVersion'
+    }
+
+    buildTypes {
+        debug { debuggable true }
+        release {
+            debuggable false
+            signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    androidResources {
+        noCompress 'db', 'png'
+    }
+}
+
+dependencies {
+    implementation 'com.squareup.okhttp3:okhttp:3.12.13'
+}

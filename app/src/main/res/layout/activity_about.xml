@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/brand_bg_light">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_rounded"
+            android:gravity="center_horizontal" android:padding="12dp"
+            android:layout_margin="6dp">
+
+            <ImageView
+                android:layout_width="56dp" android:layout_height="56dp"
+                android:src="@drawable/ic_launcher"
+                android:contentDescription="آیکون رهرو" />
+
+            <TextView
+                android:id="@+id/tv_app_name"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:text="رهرو"
+                android:textSize="22sp" android:textStyle="bold"
+                android:textColor="@color/brand_dark" />
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:text="مسیریاب اتوبوس تهران"
+                android:textSize="11sp" android:textColor="#757575" />
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:text="نسخه ۱.۰.۰"
+                android:textSize="10sp" android:textColor="#9E9E9E" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_rounded"
+            android:padding="10dp" android:layout_marginLeft="6dp" android:layout_marginRight="6dp"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="دربارهٔ رهرو" android:textSize="12sp" android:textStyle="bold"
+                android:textColor="@color/brand_dark" android:gravity="right" />
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="رهرو یک مسیریاب مستقل برای شبکه اتوبوس شهر تهران است که کمک می‌کند سریع‌ترین مسیر را با خطوط اتوبوس پیدا کنید.\n\nاین برنامه شامل ایستگاه‌های نزدیک، زمان‌بندی، جدول زمانی و اطلاعات کامل هر ایستگاه است و بر اساس اولویت شما (زمان، تعویض، پیاده‌روی) مسیرهای جایگزین پیشنهاد می‌دهد."
+                android:textSize="10sp" android:textColor="#424242"
+                android:lineSpacingExtra="3dp" android:gravity="right" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_rounded"
+            android:padding="10dp" android:layout_marginLeft="6dp" android:layout_marginRight="6dp"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="منابع داده" android:textSize="12sp" android:textStyle="bold"
+                android:textColor="@color/brand_dark" android:gravity="right" />
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="• داده ایستگاه‌ها و خطوط: تهران‌باس\n• نقشه: OpenStreetMap\n• نرم‌افزار مستقل و متن‌باز"
+                android:textSize="10sp" android:textColor="#424242"
+                android:lineSpacingExtra="3dp" android:gravity="right" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:padding="6dp">
+
+            <Button
+                android:id="@+id/btn_help_about"
+                android:layout_width="0dp" android:layout_height="36dp"
+                android:layout_weight="1" android:text="راهنما"
+                android:textSize="12sp" android:textColor="#FFFFFF"
+                android:background="@drawable/btn_secondary" android:layout_marginRight="4dp" />
+
+            <Button
+                android:id="@+id/btn_close_about"
+                android:layout_width="0dp" android:layout_height="36dp"
+                android:layout_weight="1" android:text="بستن"
+                android:textSize="12sp" android:textColor="#FFFFFF"
+                android:background="@drawable/btn_primary" android:layout_marginLeft="4dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

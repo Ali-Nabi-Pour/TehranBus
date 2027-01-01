@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="et_mobile_number" type="id"/>
+    <item name="btn_send_code" type="id"/>
+    <item name="tv_login_instead" type="id"/>
+    <item name="et_verification_code" type="id"/>
+    <item name="btn_verify" type="id"/>
+    <item name="tv_resend" type="id"/>
+    <item name="et_first_name" type="id"/>
+    <item name="et_last_name" type="id"/>
+    <item name="btn_save" type="id"/>
+    <item name="tv_back" type="id"/>
+    <item name="et_search" type="id"/>
+    <item name="btn_search" type="id"/>
+    <item name="lv_stations" type="id"/>
+    <item name="tv_empty" type="id"/>
+    <item name="lv_routes" type="id"/>
+    <item name="tv_station_name" type="id"/>
+</resources>

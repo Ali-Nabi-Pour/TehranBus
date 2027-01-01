@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="1"
+    android:versionName="1.0.0">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:largeHeap="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:name="com.bithextransit.BitHexTransitApp"
+        android:theme="@style/AppTheme">
+        
+        <activity
+            android:name=".ui.SplashActivity"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:theme="@style/AppTheme.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <activity
+            android:name=".ui.TileDownloadActivity"
+            android:label="دانلود نقشه"
+            android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:label="@string/app_name"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize"
+            android:screenOrientation="portrait" />
+            
+        <activity
+            android:name=".ui.RoutePlannerActivity"
+            android:label="مسیریابی"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.RouteStationActivity"
+            android:label="@string/route_station_title"
+            android:screenOrientation="portrait" />
+            
+        <activity
+            android:name=".ui.RegistrationActivity"
+            android:label="@string/register"
+            android:screenOrientation="portrait" />
+            
+        <activity
+            android:name=".ui.VerificationActivity"
+            android:label="@string/verification"
+            android:screenOrientation="portrait" />
+            
+        <activity
+            android:name=".ui.ProfileActivity"
+            android:label="@string/profile"
+            android:screenOrientation="portrait" />
+            
+        <activity
+            android:name=".ui.HelpActivity"
+            android:label="@string/help"
+            android:screenOrientation="portrait" />
+            
+        <activity
+            android:name=".ui.AboutActivity"
+            android:label="@string/about"
+            android:screenOrientation="portrait" />
+            
+    </application>
+
+</manifest>

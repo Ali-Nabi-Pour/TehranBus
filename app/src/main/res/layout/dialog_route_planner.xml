@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFFFF">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/brand_medium"
+        android:gravity="center_vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/btn_close"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:text="✕"
+            android:textSize="18sp"
+            android:textColor="@color/brand_text"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="مسیریابی اتوبوس"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/brand_text"
+            android:gravity="right"
+            android:paddingRight="6dp" />
+    </LinearLayout>
+
+    <!-- Input section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:background="#F5F5F5">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="مبدأ"
+            android:textSize="12sp"
+            android:textColor="#757575"
+            android:gravity="right"
+            android:paddingBottom="2dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <AutoCompleteTextView
+                android:id="@+id/et_start"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:hint="نام یا کد ایستگاه"
+                android:textSize="13sp"
+                android:textColor="#212121"
+                android:textColorHint="#9E9E9E"
+                android:singleLine="true"
+                android:background="#FFFFFF"
+                android:completionThreshold="1"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp" />
+
+            <Button
+                android:id="@+id/btn_from_location"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:layout_marginLeft="4dp"
+                android:text="موقعیت"
+                android:textSize="11sp"
+                android:textColor="#FFFFFF"
+                android:background="@color/brand_light" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="مقصد"
+            android:textSize="12sp"
+            android:textColor="#757575"
+            android:gravity="right"
+            android:paddingTop="8dp"
+            android:paddingBottom="2dp" />
+
+        <AutoCompleteTextView
+            android:id="@+id/et_end"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:hint="نام یا کد ایستگاه"
+            android:textSize="13sp"
+            android:textColor="#212121"
+            android:textColorHint="#9E9E9E"
+            android:singleLine="true"
+            android:background="#FFFFFF"
+            android:completionThreshold="1"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp" />
+
+        <Button
+            android:id="@+id/btn_search"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="10dp"
+            android:text="مسیریابی"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@color/brand_medium" />
+    </LinearLayout>
+
+    <!-- Sort bar -->
+    <LinearLayout
+        android:id="@+id/sort_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#E0E0E0"
+        android:padding="4dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/btn_sort_time"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:text="زمان"
+            android:textSize="12sp"
+            android:textColor="#212121"
+            android:gravity="center"
+            android:background="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/btn_sort_transfer"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_marginLeft="4dp"
+            android:text="کمترین تعویض"
+            android:textSize="12sp"
+            android:textColor="#212121"
+            android:gravity="center"
+            android:background="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/btn_sort_walk"
+            android:layout_width="0dp"
+            android:layout_height="36dp"
+            android:layout_weight="1"
+            android:layout_marginLeft="4dp"
+            android:text="کمترین پیاده"
+            android:textSize="12sp"
+            android:textColor="#212121"
+            android:gravity="center"
+            android:background="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- Results -->
+    <ScrollView
+        android:id="@+id/results_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#EEEEEE">
+
+        <LinearLayout
+            android:id="@+id/results_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp" />
+    </ScrollView>
+
+</LinearLayout>

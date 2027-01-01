@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/brand_bg_light">
+    <LinearLayout
+        android:id="@+id/input_area"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="#FFFFFF"
+        android:padding="6dp" android:layout_margin="6dp">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <AutoCompleteTextView
+                android:id="@+id/et_start"
+                android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1"
+                android:hint="مبدأ - نام یا کد" android:textSize="12sp"
+                android:textColor="#212121" android:textColorHint="#9E9E9E"
+                android:singleLine="true" android:background="@drawable/input_bg_rounded"
+                android:completionThreshold="1"
+                android:paddingLeft="8dp" android:paddingRight="8dp" />
+
+            <Button
+                android:id="@+id/btn_from_location"
+                android:layout_width="36dp" android:layout_height="34dp"
+                android:layout_marginLeft="4dp" android:text="📍" android:textSize="16sp"
+                android:textColor="#FFFFFF" android:background="@drawable/btn_secondary"
+                android:padding="0dp" />
+        </LinearLayout>
+
+        <AutoCompleteTextView
+            android:id="@+id/et_end"
+            android:layout_width="match_parent" android:layout_height="34dp"
+            android:layout_marginTop="4dp" android:hint="مقصد - نام یا کد"
+            android:textSize="12sp" android:textColor="#212121" android:textColorHint="#9E9E9E"
+            android:singleLine="true" android:background="@drawable/input_bg_rounded"
+            android:completionThreshold="1"
+            android:paddingLeft="8dp" android:paddingRight="8dp" />
+
+        <Button
+            android:id="@+id/btn_search"
+            android:layout_width="match_parent" android:layout_height="36dp"
+            android:layout_marginTop="6dp" android:text="مسیریابی"
+            android:textSize="13sp" android:textStyle="bold"
+            android:textColor="#FFFFFF" android:background="@drawable/btn_primary" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/sort_bar"
+        android:layout_width="match_parent" android:layout_height="28dp"
+        android:orientation="horizontal" android:background="#FFFFFF"
+        android:padding="2dp" android:layout_marginLeft="6dp" android:layout_marginRight="6dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/btn_sort_time"
+            android:layout_width="0dp" android:layout_height="24dp" android:layout_weight="1"
+            android:text="زمان" android:textSize="10sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@color/brand_medium" />
+
+        <TextView
+            android:id="@+id/btn_sort_transfer"
+            android:layout_width="0dp" android:layout_height="24dp" android:layout_weight="1"
+            android:layout_marginLeft="2dp" android:text="تعویض" android:textSize="10sp"
+            android:textColor="#212121" android:gravity="center"
+            android:background="#E0E0E0" />
+
+        <TextView
+            android:id="@+id/btn_sort_walk"
+            android:layout_width="0dp" android:layout_height="24dp" android:layout_weight="1"
+            android:layout_marginLeft="2dp" android:text="پیاده" android:textSize="10sp"
+            android:textColor="#212121" android:gravity="center"
+            android:background="#E0E0E0" />
+
+        <TextView
+            android:id="@+id/btn_edit_route"
+            android:layout_width="24dp" android:layout_height="24dp"
+            android:layout_marginLeft="2dp" android:text="✎" android:textSize="12sp"
+            android:textColor="#FFFFFF" android:gravity="center"
+            android:background="@color/brand_dark" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:layout_marginTop="4dp">
+
+        <LinearLayout
+            android:id="@+id/results_container"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="6dp" />
+    </ScrollView>
+</LinearLayout>

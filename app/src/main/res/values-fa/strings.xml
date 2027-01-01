@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="route_station_title">مسیر و ایستگاه</string>
+    <string name="register">ثبت‌نام</string>
+    <string name="verification">تایید کد</string>
+    <string name="profile">پروفایل</string>
+    <string name="help">راهنما</string>
+    <string name="about">درباره برنامه</string>
+    <string name="send_code">ارسال کد</string>
+    <string name="verify_code">تایید کد</string>
+    <string name="resend_code">ارسال دوباره کد</string>
+    <string name="login_instead">ورود به عنوان میهمان</string>
+    <string name="save">ذخیره</string>
+    <string name="search">جستجو</string>
+    <string name="enter_mobile">لطفا شماره موبایل خود را وارد کنید</string>
+    <string name="enter_code">لطفا کد تاییدیه را وارد کنید</string>
+    <string name="no_stations_found">در نزدیکی شما ایستگاهی یافت نشد</string>
+    <string name="no_routes_found">هیچ مسیری برای این ایستagogue ثبت نشده است</string>
+    <string name="loading">در حال بارگذاری...</string>
+    <string name="error_network">لطفا اتصال اینترنت خود را بررسی کنید</string>
+    <string name="error_server">خطا در ارتباط با سرور. لطفا دوباره تلاش کنید.</string>
+    <string name="search_hint">جستجوی ایستگاه...</string>
+    <string name="eta_title">زمان رسیدن اتوبوس</string>
+    <string name="ok">باشه</string>
+    <string name="cancel">انصراف</string>
+    <string name="first_name">نام</string>
+    <string name="last_name">نام خانوادگی</string>
+    <string name="mobile_number">شماره موبایل شما</string>
+    <string name="favorite_added">ایستگاه مورد نظر به لیست دلخواه‌ها اضافه شد</string>
+    <string name="favorite_removed">ایستگاه از لیست دلخواه‌ها حذف شد</string>
+</resources>

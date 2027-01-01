@@ -1,0 +1,63 @@
+# Sensitive authentication files
+.auth_token
+*.keystore
+*.jks
+local.properties
+
+# Build outputs
+/build/
+*.apk
+*.ap_
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Android
+*.dex
+*.class
+release.keystore
+*.keystore
+*.jks
+release.keystore
+*.keystore
+*.jks
+/tmp/
+
+# Build outputs
+build/
+app/build/
+
+# Gradle
+.gradle/
+
+# Keystore / secrets
+release.keystore
+*.keystore
+*.jks
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+# Reverse engineering (copyrighted material)
+reverse/
+original/
+backup/
+
+# Generated / build artifacts
+app/src/main/obj/
+app/src/main/src/gen/
+app/src/main/sources.txt
+tools/
+
+# Large databases (use Releases instead)
+app/src/*/assets/*.db
+app/src/main/assets/*.db

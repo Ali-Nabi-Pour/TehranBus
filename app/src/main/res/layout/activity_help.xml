@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/brand_bg_light">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="6dp">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_rounded"
+            android:padding="10dp" android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="📱 جستجوی ایستگاه" android:textSize="13sp"
+                android:textStyle="bold" android:textColor="@color/brand_dark"
+                android:gravity="right" />
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="در نوار بالای صفحه اصلی، نام ایستگاه را تایپ کنید. پیشنهادها نمایش داده می‌شود. روی یکی کلیک کنید تا نقشه به آن جا برود."
+                android:textSize="11sp" android:textColor="#424242"
+                android:lineSpacingExtra="3dp" android:gravity="right" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_rounded"
+            android:padding="10dp" android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="🗺️ نقشه و ایستگاه‌ها" android:textSize="13sp"
+                android:textStyle="bold" android:textColor="@color/brand_dark"
+                android:gravity="right" />
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="• در زوم‌های بالا (z13+) ایستگاه‌ها دیده می‌شوند\n• با کشیدن نقشه، ایستگاه‌های محدوده بارگذاری می‌شود\n• روی هر ایستگاه کلیک کنید تا کارت آن باز شود\n• با زدن + و − زوم کنید\n• 📍 برای پرش به موقعیت شما"
+                android:textSize="11sp" android:textColor="#424242"
+                android:lineSpacingExtra="3dp" android:gravity="right" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_rounded"
+            android:padding="10dp" android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="🚌 کارت ایستگاه" android:textSize="13sp"
+                android:textStyle="bold" android:textColor="@color/brand_dark"
+                android:gravity="right" />
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="• لیست خطوط عبوری با ETA هر خط\n• 🕒 جدول زمان‌بندی\n• ☰ ایستگاه‌های خط\n• «امکانات» و «مکان‌های اطراف»\n• ⭐ ستاره‌دار کردن ایستگاه\n• کلیک روی یک خط → پلی‌لاین رنگی روی نقشه\n• ضربه روی نقشه → کارت جمع می‌شود"
+                android:textSize="11sp" android:textColor="#424242"
+                android:lineSpacingExtra="3dp" android:gravity="right" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_rounded"
+            android:padding="10dp" android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="🧭 مسیریابی" android:textSize="13sp"
+                android:textStyle="bold" android:textColor="@color/brand_dark"
+                android:gravity="right" />
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="• نوار پایین → «مسیریابی»\n• مبدأ و مقصد را وارد کنید (نام یا کد)\n• دکمهٔ 📍 مبدأ را از موقعیت شما پر می‌کند\n• روی «مسیریابی» بزنید\n• لیست مسیرها با زمان، تعویض، پیاده\n• با دکمه‌های Sort، ترتیب را عوض کنید\n• کلیک روی یک مسیر → پلی‌لاین کامل روی نقشه"
+                android:textSize="11sp" android:textColor="#424242"
+                android:lineSpacingExtra="3dp" android:gravity="right" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_rounded"
+            android:padding="10dp" android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="⭐ علاقه‌مندی‌ها" android:textSize="13sp"
+                android:textStyle="bold" android:textColor="@color/brand_dark"
+                android:gravity="right" />
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="• نوار پایین → «علاقه‌مندی»\n• ایستگاه‌های ستاره‌دار\n• مسیرهای ذخیره‌شده\n• تاریخچهٔ اخیر (۱۰ مسیر آخر)\n• برای ذخیرهٔ مسیر، در دیالوگ جزئیات، دکمهٔ «ذخیره» را بزنید"
+                android:textSize="11sp" android:textColor="#424242"
+                android:lineSpacingExtra="3dp" android:gravity="right" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_rounded"
+            android:padding="10dp" android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="⚙️ تنظیمات" android:textSize="13sp"
+                android:textStyle="bold" android:textColor="@color/brand_dark"
+                android:gravity="right" />
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="• نوار پایین → «حالت شب/روز»\n• حالت خودکار: ۱۸:۰۰ تا ۰۶:۰۰ شب\n• دکمهٔ منوی گوشی → گزینه‌های سریع"
+                android:textSize="11sp" android:textColor="#424242"
+                android:lineSpacingExtra="3dp" android:gravity="right" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:background="@drawable/card_bg_rounded"
+            android:padding="10dp" android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="💡 نکات" android:textSize="13sp"
+                android:textStyle="bold" android:textColor="@color/brand_dark"
+                android:gravity="right" />
+
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="• برای ETA زنده، اتصال اینترنت لازم است\n• در زوم کم، ایستگاه‌ها برای سبکی نمایش داده نمی‌شوند\n• نقشه به صورت آفلاین در برنامه ذخیره شده است\n• برای جمع کردن کارت، روی نقشه ضربه بزنید"
+                android:textSize="11sp" android:textColor="#424242"
+                android:lineSpacingExtra="3dp" android:gravity="right" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_close_help"
+            android:layout_width="match_parent" android:layout_height="40dp"
+            android:layout_marginTop="6dp" android:text="بازگشت"
+            android:textSize="13sp" android:textColor="#FFFFFF"
+            android:background="@drawable/btn_primary" />
+
+    </LinearLayout>
+</ScrollView>

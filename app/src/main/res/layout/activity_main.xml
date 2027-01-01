@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <com.bithextransit.ui.map.TileMapView
+        android:id="@+id/map_view"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/search_bar"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_alignParentTop="true" android:orientation="horizontal"
+        android:padding="6dp" android:background="@color/brand_medium">
+
+        <AutoCompleteTextView
+            android:id="@+id/et_search"
+            android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1"
+            android:hint="@string/search_hint" android:imeOptions="actionSearch"
+            android:singleLine="true" android:textColor="@color/brand_dark"
+            android:textColorHint="@color/brand_text_muted"
+            android:background="@drawable/input_bg_rounded"
+            android:completionThreshold="1"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:paddingLeft="12dp" android:paddingRight="12dp" />
+
+        <Button
+            android:id="@+id/btn_search"
+            android:layout_width="wrap_content" android:layout_height="40dp"
+            android:layout_marginLeft="4dp" android:text="@string/search"
+            android:textColor="@color/brand_text" android:background="@color/brand_light" />
+
+        <ImageButton
+            android:id="@+id/btn_menu"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:layout_marginLeft="4dp"
+            android:background="@color/brand_light"
+            android:src="@android:drawable/ic_menu_more"
+            android:scaleType="centerInside"
+            android:contentDescription="منو" />
+    </LinearLayout>
+
+    <ListView
+        android:id="@+id/lv_search_results"
+        android:layout_width="match_parent" android:layout_height="200dp"
+        android:layout_below="@+id/search_bar"
+        android:background="@color/brand_dark"
+        android:divider="@color/brand_light" android:dividerHeight="1dp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/station_card"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_alignParentTop="true" android:orientation="vertical"
+        android:background="@color/brand_dark" android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:background="@color/brand_medium"
+            android:gravity="center_vertical" android:padding="8dp">
+
+            <TextView
+                android:id="@+id/tv_card_name"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:textSize="16sp"
+                android:textStyle="bold" android:textColor="@color/brand_text" />
+
+            <ImageView
+                android:id="@+id/btn_favorite_star"
+                android:layout_width="36dp" android:layout_height="36dp"
+                android:layout_marginRight="4dp"
+                android:src="@android:drawable/btn_star_big_off"
+                android:background="#00000000"
+                android:contentDescription="ذخیره ایستگاه" />
+
+            <TextView
+                android:id="@+id/btn_card_close"
+                android:layout_width="36dp" android:layout_height="36dp"
+                android:text="X" android:textSize="18sp" android:textColor="@color/brand_text"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_card_code"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingLeft="10dp" android:paddingRight="10dp"
+            android:paddingTop="6dp" android:paddingBottom="4dp"
+            android:textSize="12sp" android:textColor="@color/brand_text_muted" />
+
+        <ScrollView
+            android:id="@+id/card_routes_scroll"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:maxHeight="240dp">
+
+            <LinearLayout
+                android:id="@+id/card_routes_container"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:paddingBottom="8dp" />
+        </ScrollView>
+
+        <LinearLayout
+            android:id="@+id/card_footer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="8dp"
+            android:background="@color/brand_medium">
+
+            <Button
+                android:id="@+id/btn_features"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:text="امکانات"
+                android:textSize="12sp"
+                android:textColor="@color/brand_text"
+                android:background="@color/brand_light"
+                android:layout_marginRight="4dp" />
+
+            <Button
+                android:id="@+id/btn_pois"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:text="مکان‌های اطراف"
+                android:textSize="12sp"
+                android:textColor="@color/brand_text"
+                android:background="@color/brand_light" />
+
+            <Button
+                android:id="@+id/btn_ussd"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_weight="1"
+                android:layout_marginLeft="4dp"
+                android:text="USSD"
+                android:textSize="11sp"
+                android:textColor="@color/brand_text"
+                android:background="@color/brand_light" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/zoom_controls"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_above="@+id/btn_locate"
+        android:layout_marginRight="12dp"
+        android:layout_marginBottom="8dp"
+        android:orientation="vertical">
+
+        <ImageButton
+            android:id="@+id/btn_zoom_in"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/circle_white_bg"
+            android:src="@drawable/ic_plus_circle"
+            android:contentDescription="زوم بزرگتر"
+            android:scaleType="centerInside" />
+
+        <ImageButton
+            android:id="@+id/btn_zoom_out"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/circle_white_bg"
+            android:src="@drawable/ic_minus_circle"
+            android:contentDescription="زوم کوچکتر"
+            android:scaleType="centerInside" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/btn_locate"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="12dp"
+        android:layout_marginBottom="68dp"
+        android:background="@drawable/circle_white_bg"
+        android:src="@android:drawable/ic_menu_mylocation"
+        android:contentDescription="موقعیت من"
+        android:scaleType="centerInside" />
+
+    <!-- Bottom navigation bar -->
+    <LinearLayout
+        android:id="@+id/bottom_bar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="horizontal"
+        android:background="@color/brand_dark">
+
+        <LinearLayout
+            android:id="@+id/nav_map"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_dialog_map" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="نقشه"
+                android:textSize="10sp"
+                android:textColor="@color/brand_text" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_favorites"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/btn_star_big_on" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="علاقه‌مندی"
+                android:textSize="10sp"
+                android:textColor="@color/brand_text" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_route"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_directions" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="مسیریابی"
+                android:textSize="10sp"
+                android:textColor="@color/brand_text" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_night"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:id="@+id/iv_night_icon"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@android:drawable/ic_menu_myplaces" />
+
+            <TextView
+                android:id="@+id/tv_night_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="حالت روز"
+                android:textSize="10sp"
+                android:textColor="@color/brand_text" />
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>
